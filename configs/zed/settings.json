@@ -7,22 +7,71 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "reveal_if_open": true,
+  "helix_mode": false,
+  "which_key": {
+    "enabled": true
+  },
+  "icon_theme": "Zed (Default)",
+  "proxy": "",
+  "preview_tabs": {
+    "enable_preview_from_file_finder": true
+  },
+  "tabs": {
+    "file_icons": false,
+    "git_status": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_status_icon": true
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": true
+  },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true
+  },
+  "colorize_brackets": true,
+  "code_lens": "on",
+  "inlay_hints": {
+    "show_background": false,
+    "enabled": false
+  },
+  "completion_menu_item_kind": "symbol",
+  "minimap": {
+    "show": "auto"
+  },
+  "cursor_animation": {
+    "enabled": true
+  },
   "format_on_save": "on",
   "tab_size": 4,
   "show_wrap_guides": true,
   "wrap_guides": [80, 120],
   "buffer_font_family": "Cascadia Mono NF",
   "terminal": {
+    "font_size": 15.0,
     "font_family": "Cascadia Mono NF",
   },
   "cli_default_open_behavior": "new_window",
   "disable_ai": true,
   "window_decorations": "server",
   "project_panel": {
+    "hide_root": false,
+    "git_status_indicator": true,
+    "diagnostic_badges": true,
+    "bold_folder_labels": false,
+    "folder_indicator": "both",
     "dock": "left",
   },
   "ui_font_size": 16,
-  "buffer_font_size": 15,
+  "buffer_font_size": 15.0,
   "theme": {
     "mode": "system",
     "light": "One Light",

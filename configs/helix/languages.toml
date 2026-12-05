@@ -24,3 +24,6 @@ name = "lua"
 auto-format = true
 formatter = { command = "stylua", args = ["-"] }
 
+[[language]]
+name = "markdown"
+soft-wrap.enable = true
